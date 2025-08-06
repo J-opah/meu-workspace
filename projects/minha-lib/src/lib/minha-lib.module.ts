@@ -11,8 +11,9 @@ import { MinhaLibComponent } from './minha-lib.component';
     CommonModule,
     MinhaLibComponent
   ],
-  providers:[
-    MinhaLibService
+  providers:[MinhaLibService],
+  exports:[
+    MinhaLibComponent
   ]
 })
 export class MinhaLibModule { }
