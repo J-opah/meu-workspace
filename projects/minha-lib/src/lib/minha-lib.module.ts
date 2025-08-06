@@ -6,14 +6,11 @@ import { MinhaLibComponent } from './minha-lib.component';
 
 
 @NgModule({
-  declarations: [ ],
+  declarations: [MinhaLibComponent ],
   imports: [
-    CommonModule,
-    MinhaLibComponent
+    CommonModule
   ],
   providers:[MinhaLibService],
-  exports:[
-    MinhaLibComponent
-  ]
+  exports:[MinhaLibComponent]
 })
 export class MinhaLibModule { }
